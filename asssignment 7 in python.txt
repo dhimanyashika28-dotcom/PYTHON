@@ -1,0 +1,9 @@
+marks = 50
+def my_function():
+    global marks
+    marks = marks + 20
+    print(marks)
+    print(globals())
+
+my_function()
+print(marks)
