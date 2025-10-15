@@ -1,0 +1,10 @@
+#Write a function to calculate rate of interest for which you'll ask the value from user.if  he interest is not provided consider 12% by default and time period is 24 months program in python
+
+def calculate_interest():
+    principal = float(input("Enter the principal amount:"))
+    rate_input = input("Enter the rate of interest:")
+    time_years = 24/12
+    print("principal:",principal)
+    print("rate of interest:",rate_input)
+    print("time_years:",time_years)
+calculate_interest()
