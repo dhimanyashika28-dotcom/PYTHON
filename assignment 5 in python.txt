@@ -1,0 +1,21 @@
+n = 5
+k = 3
+a = [-2, -1, 0, 1, 2]
+
+early_students = 0
+late_students = 0
+
+for i in range(n):
+    if a[i] > 0:
+        late_students += 1
+    elif a[i] < 0 or a[i] == 0:
+        early_students += 1
+
+print("Late students:", late_students)
+print("Early students:", early_students)
+
+# Check if class is cancelled
+if early_students >= k:
+    print("Class is not cancelled")
+else:
+    print("Class is cancelled")
